@@ -1,0 +1,40 @@
+# Node modules & build output
+node_modules/
+dist/
+build/
+
+# Ignore database seed scripts/data
+src/seed/
+
+# Env files (DO NOT commit secrets!)
+.env
+.env.*
+*.local
+
+# Test & coverage output
+coverage/
+
+# Log files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Process ID files
+pids/
+*.pid
+
+# IDE/editor folders
+.vscode/
+.idea/
+.DS_Store
+
+# Next.js/other frameworks
+.next/
+.output/
+
+# Temp files
+*.seed.js.old
+tmp/
+temp/
